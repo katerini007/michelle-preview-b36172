@@ -1,0 +1,4 @@
+app_src/
+tools/
+*.log
+.DS_Store
